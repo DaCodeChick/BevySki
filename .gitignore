@@ -23,4 +23,10 @@ rustc-ice-*.txt
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 
-evidence/
+__pycache__/
+
+.DS_Store
+courses_decoded.txt
+*.app
+*.exe
+*.rsrc
